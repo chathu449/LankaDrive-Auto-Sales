@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | LankaDrive Auto Sales</title>
+    <style>
+        .header {
+            background-color: #bfb8e0;
+            padding: 30px;
+            text-align: center;
+            font-size: 15px;
+        }
+
+        .img1 {
+            float: left;
+            width: 90px;
+            height: 90px;
+            clip-path: circle(40%);
+            shape-outside: circle(45%);
+        }
+
+        h2 {
+            text-align: center;
+            padding: 10px;
+            font-size: 55px;
+        }
+
+        ul.topnav {
+            display: flex;
+            text-align: center;
+            list-style-type: none;
+            margin: 0px;
+            padding: 0px;
+            gap: 70px;
+            font-size: larger;
+            font-weight: bold;
+            background-color: #c3c4da;
+            justify-content: center;
+            align-items: center;
+        }
+
+        ul.topnav li a {
+            display: block;
+            color: #2e243d;
+            padding: 14px 16px;
+            text-decoration: none;
+        }
+
+        ul.topnav li a:hover {
+            background-color: #dddddd;
+            color: rgb(110, 71, 219);
+        }
+
+        .footer {
+            background-color: #e0d6f5;
+            padding: 10px;
+            text-align: left;
+            border: 1px solid #e1e0f0;
+            font-style: italic;
+            font-family: 'Times New Roman', Times, serif;
+        }
+
+        .email a {
+            color: #3d2424;
+            text-decoration: none;
+        }
+
+        .socialmedia a {
+            color: #3d2424;
+            text-decoration: none;
+        }
+
+        .newsletter {
+            font-style: normal;
+            font-weight: bold;
+            padding-top: 20px;
+        }
+
+        .leftbar {
+            display: flex;
+            gap: 100px;
+        }
+
+        /* Contact Details Section */
+        .contact-container {
+            max-width: 800px;
+            margin: 50px auto;
+            background: #fff;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .contact-container h3 {
+            text-align: center;
+            color: #3c3559;
+            margin-bottom: 30px;
+        }
+
+        .contact-container p {
+            font-size: 18px;
+            margin: 10px 0;
+        }
+        button {
+           padding:12px; border:none; border-radius:5px; background-color:#3c3559; color:white; font-weight:bold; cursor:pointer;
+        }
+        input, textarea {
+           padding:10px; border-radius:5px; border:1px solid #ccc
+        }
+    </style>
+</head>
+
+<body>
+    <header class="header">
+        <section>
+            <img class="img1" src="Assets/LOGO.jpeg" alt="LankaDrive Auto Sales Logo">
+            <h2>LankaDrive Auto Sales</h2>
+
+            <ul class="topnav">
+                <li><a href="home.html">Home</a></li>
+                <li><a href="aboutus.html">About Us</a></li>
+                <li><a href="vehicalelistings.html">Vehicles</a></li>
+                <li><a href="service.html">Services</a></li>
+                <li><a href="customerreviews.html">Reviews</a></li>
+                <li><a href="contactus.html">Contact Us</a></li>
+            </ul>
+        </section>
+    </header>
+<!-- Inquiry Form Section -->
+<div class="contact-container" style="margin-top:50px;">
+    <h3>Vehicle Inquiry Form</h3>
+    <form action="#" method="post" style="max-width:600px; margin:auto; display:flex; flex-direction:column; gap:15px;">
+        
+        <label for="fullname"><strong>Full Name:</strong></label>
+        <input type="text" id="fullname" name="fullname" placeholder="Enter your full name">
+        
+        <label for="email"><strong>Email Address:</strong></label>
+        <input type="email" id="email" name="email" placeholder="Enter your email" >
+        
+        <label for="contact"><strong>Contact Number:</strong></label>
+        <input type="tel" id="contact" name="contact" placeholder="Enter your contact number" >
+        
+        <label for="vehicle"><strong>Vehicle Interested In:</strong></label>
+        <input type="text" id="vehicle" name="vehicle" placeholder="Enter vehicle model" >
+        
+        <label for="message"><strong>Message:</strong></label>
+        <textarea id="message" name="message" placeholder="Enter your message" rows="5" ></textarea>
+        
+        <p><strong>Purpose:</strong></p>
+        <label><input type="radio" name="purpose" value="buy" required> Buy a vehicle</label>
+        <label><input type="radio" name="purpose" value="testdrive" required> Request test drive</label>
+        
+        <label><input type="checkbox" name="subscribe" value="yes"> Subscribe to promotional offers</label>
+        
+        <button type="submit" >Submit Inquiry</button>
+    </form>
+</div>
+    <div class="contact-container">
+        <h3>Company Contact Details</h3>
+        <div class="contact-info">
+            <p><strong>Address:</strong> No. 123, Main Street, Colombo, Sri Lanka</p>
+            <p><strong>Phone Numbers:</strong> +94 11 234 5678 | +94 77 123 4567</p>
+            <p><strong>Email:</strong>
+                <a href="mailto:info@yourcompany.com">info@yourcompany.com</a> |
+                <a href="mailto:support@yourcompany.com">support@yourcompany.com</a>
+            </p>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer">
+            <div class="contact-info">
+                <div class="leftbar">
+                    <p><b>Company Address</b>
+                        <br>No. 123, Main Street, Colombo, Sri Lanka</p>
+                    <div class="phonenumber">
+                        <p><b>Telephone Numbers</b>
+                            <br> +94 11 234 5678
+                            <br> +94 77 123 4567</p>
+                    </div>
+
+                    <div class="email">
+                        <p><b>Email Address</b>
+                            <br><a href="mailto:info@yourcompany.com">info@yourcompany.com</a>
+                            <br><a href="mailto:support@yourcompany.com">support@yourcompany.com</a>
+                        </p>
+                    </div>
+                    <div class="socialmedia">
+                        <p><b>Social Media Links</b></p>
+                        <p>Facebook: <a href="https://facebook.com/yourcompany" target="_blank">Facebook</a>
+                            <br>Instagram: <a href="https://instagram.com/yourcompany" target="_blank">Instagram</a>
+                            <br>Twitter:<a href="https://twitter.com/yourcompany" target="_blank">Twitter</a>
+                            <br>LinkedIn:<a href="https://linkedin.com/company/yourcompany" target="_blank">LinkedIn</a>
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="newsletter">
+                Newsletter Subscription Form
+                Enter your email to subscribe to our newsletter:
+                <input type="email" placeholder="Your email address">
+                <button type="submit">Subscribe</button>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

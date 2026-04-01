@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .header {
+            background-color: #beb8e0;
+            padding: 30px;
+            text-align: center;
+            font-size: 15px;
+        }
+
+        .img1 {
+            float: left;
+            width: 90px;
+            height: 90px;
+            clip-path: circle(40%);
+            shape-outside: circle(45%);
+        }
+
+        h2 {
+            text-align: center;
+            padding: 10px;
+            font-size: 55px;
+
+        }
+
+        /*nav eke style tika*/
+
+        ul.topnav {
+
+            display: flex;
+            text-align: center;
+            list-style-type: none;
+            margin: 0px;
+            padding: 0px;
+            gap: 70px;
+            font-size: larger;
+            font-weight: bold;
+            background-color: #c3c4da;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        ul.topnav li a {
+            display: block;
+            color: #2e243d;
+            padding: 14px 16px;
+            text-decoration: none;
+        }
+
+        ul.topnav li a:hover {
+            background-color: #dddddd;
+            color: rgb(110, 71, 219);
+        }
+
+        .footer {
+            background-color: #ded6f5;
+            padding: 10px;
+            text-align: left;
+            border: 1px solid #f0e0e0;
+            text-align: left;
+            text-decoration: solid;
+            font-style: italic;
+            font-family: 'Times New Roman', Times, serif;
+        }
+
+        .email a {
+            color: #3d2424;
+            text-decoration: none;
+        }
+
+        .socialmedia a {
+            color: #3d2424;
+            text-decoration: none;
+        }
+
+        .newsletter {
+            font-style: normal;
+            font-weight: bold;
+            padding-top: 20px;
+
+        }
+
+        .leftbar {
+            display: flex;
+            gap: 100px;
+        }
+
+        .intro {
+            padding: 20px;
+            font-family: 'Times New Roman', Times, serif;
+            font-size: larger;
+        }
+
+        .mission-vision {
+            background-color: #b8b8f6;
+            padding: 20px;
+            font-family: 'Times New Roman', Times, serif;
+            font-size: larger;
+        }
+
+        .mission {
+            width: 300px;
+            background-color: #ffffff;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        .vision {
+            width: 300px;
+            background-color: #ffffff;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        .why-choose-us {
+            padding: 20px;
+            font-family: 'Times New Roman', Times, serif;
+            font-size: larger;
+        }
+
+        .reason1,
+        .reason2,
+        .reason3,
+        .reason4,
+        .reason5 {
+            width: 250px;
+            background-color: #e9e9ea;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+        }
+
+        .showroom-images {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .image1,
+        .image2,
+        .image3,
+        .image4 {
+            width: 250px;
+            background-color: #ffffff;
+            padding: 10px;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+
+<body>
+    <header class="header">
+        <section>
+            <img class="img1" src="Assets/LOGO.jpeg" alt="LankaDrive Auto Sales Logo">
+            <h2>LankaDrive Auto Sales</h2>
+
+            <ul class="topnav">
+                <li><a href="home.html">Home</a></li>
+                <li><a href="aboutus.html">About Us</a></li>
+                <li><a href="vehicalelistings.html">Vehicles</a></li>
+                <li><a href="service.html">Services</a></li>
+                <li><a href="customerreviews.html">Reviews</a></li>
+                <li><a href="contactus.html">Contact Us</a></li>
+            </ul>
+        </section>
+    </header>
+
+    <section class="intro">
+        <h2>Company Introduction</h2>
+        <p>
+            LankaDrive Auto Sales is a leading automobile dealership dedicated to delivering high-quality vehicles and
+            exceptional customer service.
+            With years of experience in the automotive industry, we offer a diverse selection of vehicles ranging from
+            compact cars to luxury models.
+        </p>
+        <p>
+            Our mission is to provide reliable, affordable, and stylish vehicles while ensuring customer satisfaction at
+            every step.
+            We pride ourselves on transparency, trust, and long-term relationships with our clients.
+        </p>
+    </section>
+
+    <section class="mission-vision">
+
+        <h2 style="text-align:center;">Our Mission & Vision</h2>
+
+        <div style="display: flex; justify-content: center; gap: 40px; flex-wrap: wrap; margin-top: 20px;">
+
+            <!-- Mission -->
+            <div class="mission">
+                <h3>Our Mission</h3>
+                <p>
+                    To provide high-quality, reliable, and affordable vehicles while delivering excellent customer
+                    service.
+                    We aim to create a smooth and trustworthy car buying experience for every customer.
+                </p>
+            </div>
+
+            <!-- Vision -->
+            <div class="vision">
+                <h3>Our Vision</h3>
+                <p>
+                    To become one of the leading and most trusted auto sales companies in Sri Lanka by continuously
+                    improving our services and offering the best vehicles in the market.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="why-choose-us">
+        <h2 style="text-align:center;">Why Choose LankaDrive Auto Sales?</h2>
+
+        <div style="display: flex; justify-content: center; gap: 30px; flex-wrap: wrap; margin-top: 30px;">
+
+            <!-- reason 1 -->
+            <div class="reason1">
+                <h3>Quality Vehicles</h3>
+                <p>We provide top-condition, reliable vehicles inspected for quality and safety.</p>
+            </div>
+
+            <!-- reason 2 -->
+            <div class="reason2">
+                <h3>Affordable Prices</h3>
+                <p>Competitive pricing with transparent deals to fit every budget.</p>
+            </div>
+
+            <!-- reason 3 -->
+            <div class="reason3">
+                <h3>Excellent Customer Service</h3>
+                <p>Our friendly team is dedicated to providing a smooth buying experience.</p>
+            </div>
+
+            <!-- reason 4 -->
+            <div class="reason4">
+                <h3>Flexible Financing</h3>
+                <p>Easy installment plans and financing options to suit your needs.</p>
+            </div>
+
+            <!-- reason 5 -->
+            <div class="reason5">
+                <h3>Trusted Reputation</h3>
+                <p>Years of experience and satisfied customers make us a reliable choice.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="Showroom">
+        <h2 style="text-align:center;">Our Showroom & Vehicles</h2>
+        <p style="text-align:center;">Take a look at our showroom and some of the quality vehicles we offer.</p>
+
+        <div class="showroom-images">
+
+            <!-- images tika -->
+            <div class="image1">
+                <img src="Assets/showroon1.jpeg" alt="Showroom Interior"
+                    style="width:100%; height:150px; object-fit:cover;">
+                <div style="padding:10px; text-align:center;">Showroom Interior</div>
+            </div>
+            <div class="image2">
+                <img src="Assets/car1.jpeg" alt="Toyota Corolla" style="width:100%; height:150px; object-fit:cover;">
+                <div style="padding:10px; text-align:center;">Toyota Corolla</div>
+            </div>
+            <div class="image3">
+                <img src="Assets/car2.jpeg" alt="Honda Civic" style="width:100%; height:150px; object-fit:cover;">
+                <div style="padding:10px; text-align:center;">Honda Civic</div>
+            </div>
+            <div class="image4">
+                <img src="Assets/showroom2.jpeg" alt="Showroom Exterior"
+                    style="width:100%; height:150px; object-fit:cover;">
+                <div style="padding:10px; text-align:center;">Showroom Exterior</div>
+            </div>
+
+        </div>
+    </section>
+
+
+
+    <footer>
+        <div class="footer">
+            <div class="contact-info">
+                <div class="leftbar">
+                    <p><b>Company Address</b>
+                        <br>No. 123, Main Street, Colombo, Sri Lanka
+                    </p>
+                    <div class="phonenumber">
+                        <p><b>Telephone Numbers</b>
+                            <br> +94 11 234 5678
+                            <br> +94 77 123 4567
+                        </p>
+                    </div>
+
+
+                    <div class="email">
+                        <p><b>Email Address</b>
+                            <br><a href="mailto:info@yourcompany.com">info@yourcompany.com</a>
+                            <br><a href="mailto:support@yourcompany.com">support@yourcompany.com</a>
+                        </p>
+                    </div>
+                    <div class="socialmedia">
+                        <p><b>Social Media Links</b></p>
+                        <p>Facebook: <a href="https://facebook.com/yourcompany" target="_blank">Facebook</a>
+                            <br>Instagram: <a href="https://instagram.com/yourcompany" target="_blank">Instagram</a>
+                            <br>Twitter:<a href="https://twitter.com/yourcompany" target="_blank">Twitter</a>
+                            <br>LinkedIn:<a href="https://linkedin.com/company/yourcompany" target="_blank">LinkedIn</a>
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="newsletter">
+                Newsletter Subscription Form
+                Enter your email to subscribe to our newsletter:
+                <input type="email" placeholder="Your email address">
+                <button type="submit">Subscribe</button>
+            </div>
+        </div>
+        
+    </footer>
+</body>
+
+</html>

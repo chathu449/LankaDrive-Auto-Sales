@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LankaDrive Services</title>
+
+    <style>
+        .header {
+            background-color: #beb8e0;
+            padding: 30px;
+            text-align: center;
+        }
+
+        .img1 {
+            float: left;
+            width: 90px;
+            height: 90px;
+            clip-path: circle(40%);
+        }
+
+        h2 {
+            text-align: center;
+            padding: 10px;
+            font-size: 45px;
+        }
+
+        /* Navigation */
+        ul.topnav {
+            display: flex;
+            justify-content: center;
+            list-style-type: none;
+            margin: 20px 0 0 0;
+            padding: 0;
+            gap: 50px;
+            background-color: #c3c4da;
+            font-weight: bold;
+            font-size: larger;
+        }
+
+        ul.topnav li a {
+            display: block;
+            color: #2e243d;
+            padding: 14px 16px;
+            text-decoration: none;
+        }
+
+        ul.topnav li a:hover {
+            background-color: #dddddd;
+            color: rgb(110, 71, 219);
+        }
+        /* Services  */
+        .services {
+            padding: 50px;
+            background-color: #f0e6fa;
+        }
+
+        .service-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+            justify-content: center;
+        }
+
+        .servicecard {
+            width: 250px;
+            text-align: center;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        .servicecard img {
+            width: 60px;
+            height: 60px;
+            margin-bottom: 15px;
+        }
+
+        /* Footer */
+        .footer {
+            background-color: #e1d6f5;
+            padding: 20px;
+            font-style: italic;
+            font-family: 'Times New Roman';
+        }
+
+        .leftbar {
+            display: flex;
+            gap: 80px;
+            flex-wrap: wrap;
+        }
+
+        .email a, .socialmedia a {
+            color: #2a243d;
+            text-decoration: none;
+        }
+
+        .newsletter {
+            margin-top: 20px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+<header class="header">
+    <img class="img1" src="Assets/LOGO.jpeg" alt="Logo">
+    <h2>LankaDrive Auto Sales</h2>
+
+    <ul class="topnav">
+        <li><a href="home.html">Home</a></li>
+        <li><a href="aboutus.html">About Us</a></li>
+        <li><a href="vehicalelistings.html">Vehicles</a></li>
+        <li><a href="service.html">Services</a></li>
+        <li><a href="customerreviews.html">Reviews</a></li>
+        <li><a href="contactus.html">Contact Us</a></li>
+    </ul>
+</header>
+
+<!-- services -->
+<section class="services">
+    <h2>Our Services</h2>
+
+    <div class="service-container">
+
+        <div class="servicecard">
+            <img src="Assets/VehicleLeasingAssistance.jpeg" alt="">
+            <h3>Vehicle Leasing Assistance</h3>
+            <p>We help you choose flexible leasing options tailored to your budget.</p>
+        </div>
+
+        <div class="servicecard">
+            <img src="Assets/InsuranceArrangements.jpeg" alt="">
+            <h3>Insurance Arrangements</h3>
+            <p>Complete support for selecting and processing vehicle insurance.</p>
+        </div>
+
+        <div class="servicecard">
+            <img src="Assets/VehicleRegistrationServices.jpeg" alt="">
+            <h3>Vehicle Registration</h3>
+            <p>We handle all registration procedures quickly and legally.</p>
+        </div>
+
+        <div class="servicecard">
+            <img src="Assets/TradeInOptions .jpeg" alt="">
+            <h3>Trade-In Options</h3>
+            <p>Exchange your old vehicle for a fair price toward a new one.</p>
+        </div>
+
+        <div class="servicecard">
+            <img src="Assets/TestDriveBooking.jpeg" alt="">
+            <h3>Test Drive Booking</h3>
+            <p>Book a test drive and experience your dream vehicle.</p>
+        </div>
+
+        <div class="servicecard">
+            <img src="Assets/VehicleInspectionReports.jpeg" alt="">
+            <h3>Inspection Reports</h3>
+            <p>Get detailed vehicle condition reports before purchase.</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <div class="footer">
+        <div class="leftbar">
+            <p><b>Company Address</b><br>
+            No.123, Main Street, Colombo</p>
+
+            <p><b>Telephone</b><br>
+            +94 11 234 5678<br>
+            +94 77 123 4567</p>
+
+            <p class="email"><b>Email</b><br>
+            <a href="#">info@yourcompany.com</a></p>
+
+            <p class="socialmedia"><b>Social Media</b><br>
+            <a href="#">Facebook</a><br>
+            <a href="#">Instagram</a></p>
+        </div>
+
+        <div class="newsletter">
+            Subscribe:
+            <input type="email" placeholder="Enter email">
+            <button>Subscribe</button>
+        </div>
+    </div>
+    
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LankaDrive Auto Sales</title>
+
+    <style>
+        body {
+            background-color: #c2c0f2;
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        .header {
+            background-color: #9aa7e8;
+            padding: 10px;
+            text-align: center;
+        }
+
+        .img1 {
+            float: left;
+            width: 90px;
+            height: 90px;
+            clip-path: circle(40%);
+        }
+
+        h2 {
+            text-align: center;
+            font-size: 50px;
+            margin: 10px 0;
+        }
+
+        /* NAVBAR */
+        ul.topnav {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            background-color: #c3c4da;
+        }
+
+        ul.topnav li {
+            margin: 0 20px;
+        }
+
+        ul.topnav li a {
+            display: block;
+            padding: 14px 16px;
+            text-decoration: none;
+            color: #2e243d;
+            font-weight: bold;
+        }
+
+        ul.topnav li a:hover {
+            background-color: #ddd;
+            color: #6e47db;
+            border-radius: 5px;
+        }
+
+        /* BANNER */
+        .banner {
+            width: 100%;
+            height: 400px;
+            object-fit: cover;
+        }
+
+        .welcomemsg {
+            text-align: center;
+            font-size: 22px;
+            font-style: italic;
+            color: #3c3559;
+            margin: 20px;
+        }
+
+        /* FEATURED VEHICLES */
+        .main-content {
+            padding: 30px;
+            text-align: center;
+        }
+
+        .Featuredvehicles {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+        .car {
+            border: 1px solid #ccc;
+            padding: 15px;
+            width: 250px;
+            background-color: #fff;
+        }
+
+        .car img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+        }
+
+        /* PROMOTIONS */
+        .promo {
+            text-align: center;
+            font-size: 28px;
+        }
+
+        .promotional {
+            background-color: #dcd6f5;
+            padding: 20px;
+            text-align: center;
+            border: 1px solid #29243d;
+        }
+
+        /* GALLERY */
+        .gallery {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .gallery-item {
+            border: 1px solid #ccc;
+            width: 220px;
+            background-color: #fff;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+        }
+
+        .desc {
+            padding: 10px;
+            text-align: center;
+        }
+
+        .price {
+            color: brown;
+            font-weight: bold;
+        }
+
+        /* FOOTER */
+        .footer {
+            background-color: #dbd6f5;
+            padding: 20px;
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+        }
+
+        .footer a {
+            text-decoration: none;
+            color: #2e243d;
+        }
+
+        .newsletter input {
+            padding: 8px;
+            margin-top: 10px;
+        }
+
+        .newsletter button {
+            padding: 8px 12px;
+            background-color: #29243d;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <img class="img1" src="Assets/LOGO.jpeg" alt="Logo">
+        <h2>LankaDrive Auto Sales</h2>
+
+        <ul class="topnav">
+            <li><a href="home.html">Home</a></li>
+            <li><a href="aboutus.html">About Us</a></li>
+            <li><a href="vehicalelistings.html">Vehicles</a></li>
+            <li><a href="service.html">Services</a></li>
+            <li><a href="customerreviews.html">Reviews</a></li>
+            <li><a href="contactus.html">Contact Us</a></li>
+        </ul>
+    </header>
+
+    <!-- BANNER -->
+    <img class="banner" src="Assets/banner.png" alt="Banner">
+
+    <p class="welcomemsg">
+        Welcome to LankaDrive Auto Sales! We provide high-quality vehicles, excellent service,
+        and the best deals in Sri Lanka.
+    </p>
+
+    <!-- FEATURED VEHICLES -->
+    <section class="main-content">
+        <h2>Featured Vehicles</h2>
+
+        <div class="Featuredvehicles">
+
+            <div class="car">
+                <img src="Assets/car1.jpeg">
+                <h3>2022 Toyota Camry</h3>
+                <p>Price: LKR 5,000,000</p>
+            </div>
+
+            <div class="car">
+                <img src="Assets/car2.jpeg">
+                <h3>2021 Honda Civic</h3>
+                <p>Price: LKR 4,500,000</p>
+            </div>
+
+            <div class="car">
+                <img src="Assets/car3.png">
+                <h3>2020 Nissan Altima</h3>
+                <p>Price: LKR 4,000,000</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- PROMOTIONS -->
+    <div class="promo">
+        <h2>Special Offers & Promotions</h2>
+        <p>Don’t miss our limited-time deals!</p>
+    </div>
+
+    <div class="promotional">
+        <h3>New Year Sale</h3>
+        <p>Get up to <b>10% OFF</b></p>
+
+        <h3>Free Service</h3>
+        <p>1-year free service package</p>
+
+        <h3>Easy Payment</h3>
+        <p>Flexible installment plans</p>
+    </div>
+
+    <!-- GALLERY -->
+    <h2 style="text-align:center;">Vehicle Gallery</h2>
+
+    <div class="gallery">
+
+        <div class="gallery-item">
+            <img src="Assets/car1.jpeg">
+            <div class="desc">Toyota Corolla <br><span class="price">LKR 6,500,000</span></div>
+        </div>
+
+        <div class="gallery-item">
+            <img src="Assets/car2.jpeg">
+            <div class="desc">Honda Civic <br><span class="price">LKR 7,200,000</span></div>
+        </div>
+
+        <div class="gallery-item">
+            <img src="Assets/car3.png">
+            <div class="desc">Suzuki Swift <br><span class="price">LKR 5,800,000</span></div>
+        </div>
+
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div>
+            <p><b>Address</b><br>Colombo, Sri Lanka</p>
+            <p><b>Phone</b><br>+94 11 234 5678</p>
+        </div>
+
+        <div>
+            <p><b>Email</b><br>
+                <a href="#">info@company.com</a>
+            </p>
+        </div>
+
+        <div class="newsletter">
+            <p><b>Newsletter</b></p>
+            <input type="email" placeholder="Enter email">
+            <button>Subscribe</button>
+        </div>
+
+    </footer>
+
+</body>
+</html>

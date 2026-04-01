@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .header {
+            background-color: #bfb8e0;
+            padding: 30px;
+            text-align: center;
+            font-size: 15px;
+        }
+
+        .img1 {
+            float: left;
+            width: 90px;
+            height: 90px;
+            clip-path: circle(40%);
+            shape-outside: circle(45%);
+        }
+
+        h2 {
+            text-align: center;
+            padding: 10px;
+            font-size: 55px;
+
+        }
+
+        /*nav eke style tika*/
+
+        ul.topnav {
+
+            display: flex;
+            text-align: center;
+            list-style-type: none;
+            margin: 0px;
+            padding: 0px;
+            gap: 70px;
+            font-size: larger;
+            font-weight: bold;
+            background-color: #c3c4da;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        ul.topnav li a {
+            display: block;
+            color: #2e243d;
+            padding: 14px 16px;
+            text-decoration: none;
+        }
+
+        ul.topnav li a:hover {
+            background-color: #dddddd;
+            color: rgb(110, 71, 219);
+        }
+
+        .footer {
+            background-color: #dbd6f5;
+            padding: 10px;
+            text-align: left;
+            border: 1px solid #f0e0e0;
+            text-align: left;
+            text-decoration: solid;
+            font-style: italic;
+            font-family: 'Times New Roman', Times, serif;
+        }
+        .email a {
+            color: #3d2424;
+            text-decoration: none;
+        }
+        .socialmedia a {
+            color: #3d2424;
+            text-decoration: none;
+        }
+
+        .newsletter {
+            font-style: normal;
+            font-weight: bold;
+            padding-top: 20px;
+
+        }
+        .leftbar {
+            display: flex;
+            gap: 100px;
+        }
+       .testimonials {
+    padding: 50px;
+    background: #f5f0ff;
+    text-align: center; /* Fixed center alignment */
+}
+
+.testimonials-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    padding: 50px;
+    background: #f5f0ff;
+}
+
+.testimonialcard {
+    width: 280px;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+    </style>
+</head>
+
+<body>
+    <header class="header">
+        <section>
+            <img class="img1" src="Assets/LOGO.jpeg" alt="LankaDrive Auto Sales Logo">
+            <h2>LankaDrive Auto Sales</h2>
+
+            <ul class="topnav">
+                <li><a href="home.html">Home</a></li>
+                <li><a href="aboutus.html">About Us</a></li>
+                <li><a href="vehicalelistings.html">Vehicles</a></li>
+                <li><a href="service.html">Services</a></li>
+                <li><a href="customerreviews.html">Reviews</a></li>
+                <li><a href="contactus.html">Contact Us</a></li>
+            </ul>
+        </section>
+    </header>
+
+
+<section class="testimonials">
+    <h2 style="text-align:center; margin-bottom:40px;">Customer Testimonials</h2>
+
+    <div class="testimonial-container">
+
+        <div class="testimonial1">
+            <h3>Kasun Perera</h3>
+            <p>⭐⭐⭐⭐⭐</p>
+            <p>"Excellent service! I found my dream car at a great price. Highly recommend LankaDrive."</p>
+            <small>Date of Purchase: 12 March 2025</small>
+        </div>
+
+        <div class="testimonial2" >
+            <h3>Nadeesha Silva</h3>
+            <p>⭐⭐⭐⭐</p>
+            <p>"Very professional staff and smooth process. The test drive booking was quick and easy."</p>
+            <small>Date of Purchase: 5 January 2025</small>
+        </div>
+
+        <div class="testimonial3">
+            <h3>Ruwan Fernando</h3>
+            <p>⭐⭐⭐⭐⭐</p>
+            <p>"Great experience! Transparent pricing and excellent vehicle condition."</p>
+            <small>Date of Purchase: 20 February 2025</small>
+        </div>
+
+    </div>
+
+    <!-- Video eka -->
+    <div style="text-align:center; margin-top:50px;">
+        <h3>Customer Video Testimonial</h3>
+        <video width="400" autoplay muted loop controls>
+            <source src="Assets/testvidio.mp4"  type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+    </div>
+
+</section>
+
+
+    <footer>
+        <div class="footer">
+            <div class="contact-info">
+                <div class="leftbar">
+                <p><b>Company Address</b> 
+                    <br>No. 123, Main Street, Colombo, Sri Lanka</p>
+                <div class="phonenumber">
+                    <p><b>Telephone Numbers</b>
+                   <br> +94 11 234 5678
+                   <br> +94 77 123 4567</p>
+                </div>
+
+                
+                <div class="email">
+                    <p><b>Email Address</b>
+                    <br><a href="mailto:info@yourcompany.com">info@yourcompany.com</a>
+                    <br><a href="mailto:support@yourcompany.com">support@yourcompany.com</a>
+                    </p>
+                </div>
+                <div class="socialmedia">
+                    <p><b>Social Media Links</b></p>
+                    <p>Facebook: <a href="https://facebook.com/yourcompany" target="_blank">Facebook</a>
+                    <br>Instagram: <a href="https://instagram.com/yourcompany" target="_blank">Instagram</a>
+                    <br>Twitter:<a href="https://twitter.com/yourcompany" target="_blank">Twitter</a>
+                    <br>LinkedIn:<a href="https://linkedin.com/company/yourcompany" target="_blank">LinkedIn</a></p>
+                </div>
+                </div>
+            </div>
+            <div class="newsletter">
+                Newsletter Subscription Form
+                Enter your email to subscribe to our newsletter:
+                <input type="email" placeholder="Your email address">
+                <button type="submit">Subscribe</button>
+            </div>
+        </div>
+        
+    </footer>
+</body>
+
+</html>
